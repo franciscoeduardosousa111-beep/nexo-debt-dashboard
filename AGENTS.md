@@ -33,3 +33,6 @@ use the editor.
 - Preserve the target TanStack runtime versions and source visual shell; this retains the original prototype without introducing incompatible bootstrapping.
 - Customer records live in a React provider around the shared shell; this keeps local edits across list/detail navigation without backend persistence.
 - Customer feature files use the original custom UI controls and theme variables, with additions appended to the global stylesheet; this keeps the imported design consistent.
+- Region maps use a single data-driven component for dental, body, animal and vehicle variants; this keeps selection and status semantics consistent across verticals.
+- Sales use native HTML drag/drop with an equivalent move menu and funnel-local stages; this preserves accessible movement without a drag library.
+- Keep feature business calculations in browser-safe pure helpers with focused tests; this verifies prototype rules without introducing persistence.

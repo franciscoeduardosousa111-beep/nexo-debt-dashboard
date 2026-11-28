@@ -10,6 +10,11 @@ import { useCustomers } from './CustomersProvider';
 import { ClientForm } from './ClientForm';
 import { ClientAbout } from './ClientAbout';
 import { ClientDebts } from './ClientDebts';
+import { ClientQuotes } from './ClientQuotes';
+import { ClientServices } from './ClientServices';
+import { ClientQuestionnaires } from './ClientQuestionnaires';
+import { ClientImages } from './ClientImages';
+import { ClientDocuments } from './ClientDocuments';
 import { initials } from './model';
 
 export function ClientDetail({ id }: { id: string }) {
@@ -25,7 +30,11 @@ export function ClientDetail({ id }: { id: string }) {
     <Tabs items={config.clientTabs.map(key => config.tabLabels[key])} value={config.tabLabels[active]} onChange={label => { const key = config.clientTabs.find(key => config.tabLabels[key] === label); if (key) setTab(key); }} />
     <div hidden={active !== 'sobre'}><ClientAbout client={client} onEdit={() => setEditing(true)} /></div>
     <div hidden={active !== 'debitos'}><ClientDebts key={id} /></div>
-    {active !== 'sobre' && active !== 'debitos' && <EmptyState title="Disponível na próxima etapa" description="" />}
+    <div hidden={active !== 'orcamentos'}><ClientQuotes key={id} client={client} /></div>
+    <div hidden={active !== 'servicos'}><ClientServices key={id} /></div>
+    <div hidden={active !== 'questionario'}><ClientQuestionnaires key={id} /></div>
+    <div hidden={active !== 'imagens'}><ClientImages key={id} /></div>
+    <div hidden={active !== 'documentos'}><ClientDocuments key={id} /></div>
     {editing && <ClientForm initial={client} onClose={() => setEditing(false)} onSave={updated => { save(updated); setEditing(false); }} />}
   </main>;
 }
