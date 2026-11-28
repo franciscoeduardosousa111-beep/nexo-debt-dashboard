@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Preserve the target TanStack runtime versions and source visual shell; this retains the original prototype without introducing incompatible bootstrapping.
+- Customer records live in a React provider around the shared shell; this keeps local edits across list/detail navigation without backend persistence.
+- Customer feature files use the original custom UI controls and theme variables, with additions appended to the global stylesheet; this keeps the imported design consistent.

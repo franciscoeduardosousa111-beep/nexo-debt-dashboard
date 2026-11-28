@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/franciscoeduardosousa111-beep/agenda-and-insights/tree/main",
+  "scope": "Etapa 2A; preservar base e implementar Clientes e Ficha",
+  "capabilities": [
+    {"capability":"code","source":"TanStack Start, React, Tailwind v4","outcome":"preserved original shell, data, dashboard and agenda; implemented stage 2A with target runtime versions unchanged","status":"verified","next_action":null},
+    {"capability":"schema, records, auth identities, authorization","source":"local mock arrays and demo login; no database or real authentication call sites","outcome":"not applicable; visual prototype only","status":"accepted","next_action":null},
+    {"capability":"uploaded file bytes","source":"reference images only","outcome":"inspect without embedding","status":"verified","next_action":null},
+    {"capability":"external providers, public endpoints, callbacks, webhooks, schedules, secrets, cutover","source":"no production integrations detected","outcome":"not applicable","status":"accepted","next_action":null},
+    {"capability":"verification","source":"base dashboard and requested customer workflows","outcome":"seven tests pass; live create/edit/readback, required fields, debt creation/receipt, search, vertical tab reset, invalid ID, desktop and mobile checked; no runtime errors; build OK","status":"verified","next_action":null}
+  ]
+}
